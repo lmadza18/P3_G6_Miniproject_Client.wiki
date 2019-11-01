@@ -1,1 +1,1 @@
-Welcome to the P3_G6_Miniproject_Client wiki!
+/Users/torarnthpetersen/Desktop/Screenshot 2019-11-01 at 12.41.28.png
