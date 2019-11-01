@@ -1,1 +1,1 @@
-![](https://github.com/lmadza18/P3_G6_Miniproject_Client/blob/master/MiniProjectClassDiagram.mdj)![]
+[Class Diagram](https://github.com/lmadza18/P3_G6_Miniproject_Client/blob/master/MiniProjectClassDiagram.mdj)
