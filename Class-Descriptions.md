@@ -31,3 +31,4 @@ Furthermore, this class is detecting key operations by the user; keyPressed and 
 This is the Main class, the launch method starts the overridden start-method which sets up the GUI
 
 **RootUI**
+This class sets up the graphical interface of the program.
