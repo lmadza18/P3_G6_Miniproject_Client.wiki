@@ -1,1 +1,0 @@
-[Class Diagram](https://github.com/lmadza18/P3_G6_Miniproject_Client/commit/fab33c4118b7cfc5ff9cda716baf517d4a8065b7)
