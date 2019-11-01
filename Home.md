@@ -1,2 +1,5 @@
-[Class Diagram](https://github.com/lmadza18/P3_G6_Miniproject_Client/blob/master/MiniProjectClassDiagram.mdj)
-[Sequence Diagram](https://github.com/lmadza18/P3_G6_Miniproject_Client/commit/5f8ac3de180c6ae77afa5bad2439f56337734bed#diff-0a9314599219b1496f4fcdf53b333dfc)
+[Class Diagram](https://github.com/lmadza18/P3_G6_Miniproject_Client/blob/2af197c470f30b64185fe4878afd201d729ab2cb/Wiki/Class_Diagram.png)
+
+[Sequence Diagram](https://github.com/lmadza18/P3_G6_Miniproject_Client/blob/2af197c470f30b64185fe4878afd201d729ab2cb/Wiki/Sequence_Diagram.png)
+
+[Use Case Diagram ](https://github.com/lmadza18/P3_G6_Miniproject_Client/blob/2af197c470f30b64185fe4878afd201d729ab2cb/Wiki/Use_Case_Diagram.png)
